@@ -19,7 +19,8 @@ tags: ["r", "rstudio", "installation"]
     1. Subtab _Editing_
         1. _Insert spaces for tab:_ `aanvinken`
         1. _Tab width:_ `2`
-        1. _Soft-wrap R source files:_ `aanvinken`
+    1. Subtab _Display_
+        1. _Soft-wrap source files:_ `aanvinken`
     1. Subtab _Saving_
         1. _Default text encoding:_ `UTF-8`
     1. Subtab _Diagnostics_
